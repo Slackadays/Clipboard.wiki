@@ -38,6 +38,12 @@ Zero Config programs are too rare and they should become more common.
 
 Clipboard has what I want to call a "zero BS" status. To get started using Clipboard, there is no BS install process, there is no BS compile process, there is no BS setup process, there is no BS configuration process (thanks, Zero Config!), and finally, there is no BS usage process. You can get started using what you might **think** you might have to do. In other words, Clipboard is designed around your intuitions.
 
+# Colorful Text
+
+I've noticed that terminal software often lacks colorful output. In comparison, all of Clipboard's text assets have color baked into them. The problem here is that color adds stimulation to your mind. You can use color to convey a message. For example, you could make errors red to emphasize how "error-like" they are. You could make a conformation message green to emphasize how successfully the task completed. Alternatively, you can highlight a solution in hot pink to make it stand out. How often do you see hot pink text on a black background. As of this writing, not very often. All of these examples Clipboard uses to improve the user experience. And, of course, if you really don't need colors, you can always use NO_COLOR and Clipboard's Zero Config feature to fix that.
+
+Something I've seen is that some people think color should be disabled by default and only enabled by the user. I've also noticed that these people tend to be old white men yelling at clouds, so there's that.
+
 # Dead Simple Code
 
 Clipboard is tiny. In fact, as of this writing, it's one single C++ file without any external dependencies. This C++ file is not obfuscated or compressed in any way. Instead, it simply makes clever use of Modern C++ features. One such feature it uses is the filesystem library. In fact, without the filesystem library, Clipboard wouldn't exist as it does right now.
