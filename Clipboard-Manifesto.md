@@ -3,7 +3,7 @@ Clipboard aims to fulfill the following goals in order of descending importance.
 
 # **User Experience**
 
-Clipboard must ensure an ideal user experience for everyone. Within this goal, the user experience of inexperienced users takes priority ver that of advanced users.
+Clipboard must ensure an ideal user experience for everyone. Within this goal, the user experience of inexperienced users takes priority over that of advanced users.
 
 # **Compatibility**
 
