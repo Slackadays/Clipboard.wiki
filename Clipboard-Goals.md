@@ -8,9 +8,9 @@ Clipboard must ensure an ideal user experience for everyone. Within this goal, t
 
 Clipboard must not depend on external libraries or specific processor architectures or operating systems.
 
-# **Correctness**
+# **Pragmatism over Correctness**
 
-Clipboard must act as users expect a clipboard to act.
+Clipboard must act as users expect a clipboard to act, but the method to accomplish this may be more pragmatic than correct.
 
 # **Simplicity**
 
