@@ -1,4 +1,4 @@
-I made (and am still making) Clipboard to solve certain problems I've found that are too common in terminal software today. Here are just a few of them that Clipboard solves. I've tried to order these problems in the order that you might encounter them.
+Certain systemic problems plague terminal software today. I've tried to make Clipboard solve a few of them. I've also tried to order these problems below in the order that you might encounter them.
 
 # Discoverability
 
