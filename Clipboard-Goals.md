@@ -1,4 +1,3 @@
-Welcome to the Clipboard Manifesto!
 Clipboard aims to fulfill the following goals in order of descending importance.
 
 # **User Experience**
