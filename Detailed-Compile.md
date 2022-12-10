@@ -18,4 +18,6 @@ This will let CMake automatically find a compatible build system.
 
 # Install Clipboard
 
-This will copy the `clipboard` binary file to `/usr/bin` and automatically create a symlink to this new file with name `cb`, also in `/usr/bin`. TODO: Change this behavior for Windows and other platforms without `/usr/bin`.
+`cmake --install .`
+
+On most platforms except Windows, this will copy the `clipboard` file to /usr/bin and create a symlink to that file with name `cb` in /usr/bin.
