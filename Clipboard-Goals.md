@@ -12,13 +12,13 @@ Clipboard must ensure an ideal user experience for everyone. Within this goal, t
 
 Clipboard must ensure a small binary size so that it can be easily installed, moved, and executed under conditions of low system resources or slow network connections.
 
-# **Pragmatism over Correctness**
-
-Clipboard must act as users expect a clipboard to act, but the method to accomplish this may be more pragmatic than correct.
-
 # **Simplicity**
 
 Clipboard must be made as simple as possible, but not simpler.
+
+# **Pragmatism over Correctness**
+
+Clipboard must act as users expect a clipboard to act, but the method to accomplish this may be more pragmatic than correct.
 
 # **Speed**
 
