@@ -8,7 +8,7 @@ Clipboard uses CMake to compile. You will also need a compiler that supports the
 
 Apply CMake to the `src` directory. If you just cloned Clipboard...
 
-`cmake Clipboard/src`
+`cmake Clipboard`
 
 # Compile with CMake
 
