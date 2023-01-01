@@ -8,7 +8,7 @@ Clipboard works with the following GUI clipboards:
 
 | System | Read | Write |
 |--------|------|-------|
-|X11     |  :screwdriver: | :x:   |
+|X11     |  :screwdriver: | :screwdriver:   |
 |Wayland | :x:  | :x:   |
 |Windows |:heavy_check_mark:| :heavy_check_mark: |
 |macOS   |:x:|:x:|
