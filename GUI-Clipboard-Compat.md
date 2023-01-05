@@ -13,4 +13,4 @@ Clipboard works with the following GUI clipboards:
 |Windows |:heavy_check_mark:| :heavy_check_mark: |
 |macOS   |:screwdriver:|:x:|
 
-Current as of version 0.2.0
+Current as of the latest commit
