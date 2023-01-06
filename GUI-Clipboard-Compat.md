@@ -11,6 +11,6 @@ Clipboard works with the following GUI clipboards:
 |X11     |  :heavy_check_mark: | :screwdriver:   |
 |Wayland | :x:  | :x:   |
 |Windows |:heavy_check_mark:| :heavy_check_mark: |
-|macOS   |:heavy_check_mark:|:x:|
+|macOS   |:heavy_check_mark:|:heavy_check_mark:|
 
 Current as of the latest commit
