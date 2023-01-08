@@ -11,3 +11,7 @@ Clipboard isn't like `cp` or `mv` at all. Instead, it's its own thing. Clipboard
 # What does Clipboard offer over `xclip` and `pbcopy`?
 
 Clipboard is the replacement for these tools. Clipboard offers a unified interface to copy anything into the clipboards that these tools interact with. In addition, Clipboard lets you copy files directory, which neither `xclip` nor `pbcopy` offer.
+
+# Can I use Clipboard in scripts?
+
+Totally! In fact, Clipboard has several checks specifically for script usage. And, since the clipboard is almost always system-wide, Clipboard offers an easy path to file/data sharing across your scripts.
