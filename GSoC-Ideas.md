@@ -25,3 +25,7 @@ Because Clipboard lives on the bleeding edge of the C++ language, we've encounte
 ## More Actions
 
 Clipboard uses GitHub Actions for CI builds. Because we want to ensure that Clipboard works on any platform that supports a certain C++ standard, we need lots of different Actions to get an idea of what platforms are up to this task, and this is a tricky task.
+
+## Thorough documentation
+
+Clipboard currently has documentation available on the GitHub Wiki. Additionally, there is a Clipboard website on GitHub Pages. Both of these could use more thoughtful documentation, and the website in particular could use some design work to be as polished as it can be.
