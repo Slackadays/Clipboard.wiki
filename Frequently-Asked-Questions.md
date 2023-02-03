@@ -8,9 +8,9 @@ Clipboard saves everything you cut, copy, or pipe in to a special directory that
 
 Clipboard isn't like `cp` or `mv` at all. Instead, it's its own thing. Clipboard lets you copy files and folders and not have to think about where you want to put them. Think of it like an assistant who knows everything about what you want to move around, and not as a single-action tool like `cp` or `mv`.
 
-# What does Clipboard offer over `xclip` and `pbcopy`?
+# What does Clipboard offer over `xclip` and `pbcopy` and `wl-copy`?
 
-Clipboard is the replacement for these tools. Clipboard offers a unified interface to copy anything into the clipboards that these tools interact with. In addition, Clipboard lets you copy files directory, which neither `xclip` nor `pbcopy` offer.
+Clipboard is the replacement for these tools. Clipboard offers a unified interface to copy anything into the clipboards that these tools interact with. In addition, Clipboard lets you copy files directly, painlessly.
 
 # Can I use Clipboard in scripts?
 
