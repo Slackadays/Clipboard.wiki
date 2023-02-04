@@ -16,7 +16,7 @@ Clipboard prioritizes user experience above everything else. However, there hasn
 
 ## More packaging
 
-Clipboard is only in a couple package managers right now. Unfortunately, because each packaging system has its own special system, we haven't had much time to make lots of different Clipboard packages, much less submit and maintain them.
+Clipboard is only in a couple package managers right now. Unfortunately, because each packaging system has its own special system, we haven't had much time to make lots of different Clipboard packages, much less submit and maintain them. For example, we could have an AppImage package for older systems without the required libraries.
 
 ## Fixed compiler bugs
 
