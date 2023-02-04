@@ -12,5 +12,6 @@ Clipboard works with the following GUI clipboards:
 |Wayland | :heavy_check_mark: | :heavy_check_mark: |
 |Windows |:heavy_check_mark:| :heavy_check_mark: |
 |macOS   |:heavy_check_mark:|:heavy_check_mark:|
+|Android| :x: | :x: |
 
 Current as of the latest commit
