@@ -13,6 +13,6 @@ Clipboard works with the following GUI clipboards:
 |Windows |:heavy_check_mark:| :heavy_check_mark: |
 |macOS   |:heavy_check_mark:|:heavy_check_mark:|
 |Haiku|:screwdriver:|:screwdriver:|
-|Android| :x: | :x: |
+|Android| :screwdriver: | :screwdriver: |
 
 Current as of the latest commit
