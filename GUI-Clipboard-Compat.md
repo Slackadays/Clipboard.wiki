@@ -12,7 +12,7 @@ Clipboard works with the following GUI clipboards:
 |Wayland | :heavy_check_mark: | :heavy_check_mark: |
 |Windows |:heavy_check_mark:| :heavy_check_mark: |
 |macOS   |:heavy_check_mark:|:heavy_check_mark:|
-|Haiku|:screwdriver:|:screwdriver:|
+|Haiku|:heavy_check_mark:|:heavy_check_mark:|
 |Android| :screwdriver: | :screwdriver: |
 
 Current as of the latest commit
