@@ -1,4 +1,4 @@
-Clipboard works with the following GUI clipboards:
+CB works with the following GUI clipboards:
 
 :x: = Not supported yet
 
