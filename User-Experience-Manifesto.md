@@ -1,4 +1,4 @@
-Certain systemic problems plague terminal software today. I've tried to make CB solve a few of them. I've also tried to order these problems below in the order that you might encounter them.
+Certain systemic problems plague terminal software today. I've tried to make the Clipboard Project solve a few of them. I've also tried to order these problems below in the order that you might encounter them.
 
 # Discoverability
 
