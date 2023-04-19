@@ -6,7 +6,7 @@ The full name of this software project.
 
 ### CB
 
-The name of the tool from the Clipboard Project that interacts with the clipboard.
+The abbreviation of the Clipboard Project.
 
 # Technical Terminology
 
