@@ -1,6 +1,6 @@
 # Intro
 
-Many CB users have asked how to sync the clipboard across two systems. As it turns out, there is a simple way to do it (in theory).
+Many Clipboard Project users have asked how to sync the clipboard across two systems. As it turns out, there is a simple way to do it (in theory).
 
 # How To Do It
 
