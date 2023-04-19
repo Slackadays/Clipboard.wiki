@@ -1,4 +1,4 @@
-Many people frequently ask questions about CB. Here's some of them answered!
+Many people frequently ask questions about the Clipboard Project. Here's some of them answered!
 
 # How does CB work?
 
