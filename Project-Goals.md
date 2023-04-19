@@ -1,4 +1,4 @@
-CB from the Clipboard Project aims to fulfill the following goals in order of descending importance.
+The Clipboard Project aims to fulfill the following goals in order of descending importance.
 
 # **User Experience**
 
