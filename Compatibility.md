@@ -1,4 +1,4 @@
-CB claims to support anything that supports C++20. How does this work?
+The Clipboard Project claims to support anything that supports C++20. How does this work?
 
 # CB is simply standards-compliant
 
