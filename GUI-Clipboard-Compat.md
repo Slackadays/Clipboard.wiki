@@ -6,13 +6,13 @@ The Clipboard Project works with the following GUI clipboards:
 
 :heavy_check_mark: = Supported
 
-| System | Read | Write |
-|--------|------|-------|
-|X11     |  :heavy_check_mark: | ✔️   |
-|Wayland | :heavy_check_mark: | :heavy_check_mark: |
-|Windows |:heavy_check_mark:| :heavy_check_mark: |
-|macOS   |:heavy_check_mark:|:heavy_check_mark:|
-|Haiku|:heavy_check_mark:|:heavy_check_mark:|
-|Android| :screwdriver: | :screwdriver: |
+| System | Read             | Write            | Custom MIME      |
+|--------|------------------|------------------|------------------|
+|X11     |:heavy_check_mark:|✔️                 |:heavy_check_mark:| 
+|Wayland |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Windows |:heavy_check_mark:|:heavy_check_mark:|:x:               |
+|macOS   |:heavy_check_mark:|:heavy_check_mark:|:x:               |
+|Haiku   |:heavy_check_mark:|:heavy_check_mark:|:x:               |
+|Android |:screwdriver:     |:screwdriver:     |:x:               |
 
 Current as of the latest commit
