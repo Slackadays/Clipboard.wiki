@@ -12,8 +12,8 @@ On GitHub, we give CB an almost ridiculous description to grab your attention. H
 
 ## Dependencies
 
-As of CB 0.6.0, the only hard dependencies are CMake and a compiler with C++20 support. This version requires at least CMake 3.16 and GCC 11 or Clang 14. For X11 support, all extra that is needed is libx11. For Wayland, because the protocols aren't as mature as X11, we need the Wayland Protocols tools in addition to libwayland.
+As of CB 0.7.1, the only hard dependencies are CMake and a compiler with C++20 support. This version requires at least CMake 3.16 and GCC 11 or Clang 14. For X11 support, all extra that is needed is libx11. For Wayland, because the protocols aren't as mature as X11, we need the Wayland Protocols tools in addition to libwayland.
 
 ## Artifacts
 
-As of 0.6.0, CMake builds the `clipboard` executable on non-Windows systems, and `clipboard.exe` on Windows. For X11, it also builds the dynamically loadable library `libclipboardx11.so`, and `libclipboardwayland.so` for Wayland. However, the next version will replace the `clipboard` and `clipboard.exe` executables with `cb` and `cb.exe` instead.
+As of 0.7.1, CMake builds the `cb` executable on non-Windows systems, and `cb.exe` on Windows. For X11, it also builds the dynamically loadable library `libcbx11.so`, and `libcbwayland.so` for Wayland.
