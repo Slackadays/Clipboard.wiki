@@ -14,5 +14,6 @@ The Clipboard Project works with the following GUI clipboards:
 |macOS   |:heavy_check_mark:|:heavy_check_mark:|:x:               |
 |Haiku   |:heavy_check_mark:|:heavy_check_mark:|:x:               |
 |Android |:screwdriver:     |:screwdriver:     |:x:               |
+| OSC 52 |:heavy_check_mark:|:heavy_check_mark:|:x:               |
 
 Current as of the latest commit
